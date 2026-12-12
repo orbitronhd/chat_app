@@ -53,11 +53,11 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBe07M1Ct4yCNXpn_P8rMEVe7_sERphYPo',
-    appId: '1:483124086392:android:4637b02c27b99c1959cf8d',
-    messagingSenderId: '483124086392',
-    projectId: 'flutter-7cf5f',
-    databaseURL: 'https://flutter-7cf5f-default-rtdb.firebaseio.com',
-    storageBucket: 'flutter-7cf5f.firebasestorage.app',
+    apiKey: '',
+    appId: '',
+    messagingSenderId: '',
+    projectId: '',
+    databaseURL: '',
+    storageBucket: '',
   );
 }
