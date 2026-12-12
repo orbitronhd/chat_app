@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "483124086392",
+    "firebase_url": "https://flutter-7cf5f-default-rtdb.firebaseio.com",
+    "project_id": "flutter-7cf5f",
+    "storage_bucket": "flutter-7cf5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483124086392:android:4637b02c27b99c1959cf8d",
+        "android_client_info": {
+          "package_name": "org.zencil.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe07M1Ct4yCNXpn_P8rMEVe7_sERphYPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
